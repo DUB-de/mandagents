@@ -13,5 +13,5 @@
     "Kurzexposé",
     "blind teaser"
   ],
-  "icon": "./icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
