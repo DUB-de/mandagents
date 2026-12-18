@@ -1,0 +1,17 @@
+{
+  "name": "mandagents",
+  "displayName": "M&Agents by DUB",
+  "version": "0.1.0",
+  "description": "Draft an anonymous business sale teaser and flag identifying details in German or English, using only the notes you provide.",
+  "author": {
+    "name": "Deutsche Unternehmerbörse DUB.de GmbH"
+  },
+  "license": "Proprietary",
+  "keywords": [
+    "business succession",
+    "Unternehmensnachfolge",
+    "Kurzexposé",
+    "blind teaser"
+  ],
+  "icon": "./icon.png"
+}
