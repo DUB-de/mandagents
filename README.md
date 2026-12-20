@@ -1,6 +1,8 @@
-# M&Agents by DUB
+# M&Agents
 
-Turn brief notes about a business into an anonymous teaser for potential successors. Owners and advisers in Germany, Austria and Switzerland can draft a title and short introduction, check an existing text for identifying details and see which facts still need clarification. The buyer text stays separate from the confidentiality review.
+M&Agents is an AI assistant from DUB for business sellers, M&A advisers and private equity teams. Create anonymous business sale teasers, identify confidentiality risks and prepare transaction documents for sharing with potential buyers.
+
+This version focuses on the first document shared with a prospective buyer, the anonymous teaser. Use your own notes to draft a title and short introduction, check an existing text for identifying details and see which facts still need clarification. The buyer text stays separate from the confidentiality review.
 
 [Contact DUB](https://www.dub.de/de/kontakt/) · [Privacy](https://github.com/DUB-de/mandagents#privacy)
 
@@ -16,7 +18,7 @@ If no draft appears, describe the main activity and customer group in general te
 
 ## Privacy
 
-M&Agents by DUB 0.1.0 is a set of written instructions for Claude. Claude uses the notes or draft you supply to write a teaser and flag identifying details. This can involve reading personal details if you include them. Omit names, addresses, contact information, customer lists and confidential documents before you start. Removing details from the output does not erase the original message.
+M&Agents 0.1.1 is a set of written instructions for Claude. Claude uses the notes or draft you supply to write a teaser and flag identifying details. This can involve reading personal details if you include them. Omit names, addresses, contact information, customer lists and confidential documents before you start. Removing details from the output does not erase the original message.
 
 The plugin has no external tools, tracking or storage. It sends no chat content to Deutsche Unternehmerbörse DUB.de GmbH or other external services. DUB receives and retains no chat data through this plugin. Claude processes your chat under the terms and data settings of your account or organization. See [Anthropic’s privacy policy](https://www.anthropic.com/legal/privacy). If you contact DUB separately, the [DUB website privacy notice](https://www.dub.de/de/datenschutz/) applies. Please omit deal details from support requests.
 
